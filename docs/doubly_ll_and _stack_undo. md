@@ -1,0 +1,11 @@
+# Doubly Linked List & Stack (Per-User Undo)
+
+## 1. Doubly Linked List — Day Navigation
+- **Purpose:** Organize daily records to move forward and backward between days.
+- **How it Works:** Each day is a Node with `prev` (previous day) and `next` (next day) links. Duplicate dates are checked before adding a new date.
+- **Impact:** Moving between previous and next day records is easy without scanning all data again.
+
+## 2. Stack — Per-User Undo (LIFO)
+- **Purpose:** Revert an accidental Punch In/Out or Break action.
+- **How it Works:** Every action is pushed onto a Stack (Last In First Out). Clicking Undo pops the top action and restores hours, overtime, and late count.
+- **Impact:** Only the current user's last action is undone; other users are unaffected.
