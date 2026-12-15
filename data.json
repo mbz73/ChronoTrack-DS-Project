@@ -1,0 +1,89 @@
+{
+  "ABC": {
+    "isPunchedIn": false,
+    "onBreak": false,
+    "totalHours": 0.845,
+    "overtime": 0.835833,
+    "breakHours": 0,
+    "lateArrivals": 15,
+    "sessions": [
+      { "date": "2026-12-08", "startTime": "23:47:50", "endTime": "23:47:52", "type": "Work", "hours": 0.000555556, "overtime": 0.000555556 },
+      { "date": "2026-12-08", "startTime": "23:47:54", "endTime": "23:47:55", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:47:55", "endTime": "23:47:56", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:47:56", "endTime": "23:47:57", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:47:57", "endTime": "23:47:57", "type": "Work", "hours": 0, "overtime": 0 },
+      { "date": "2026-12-08", "startTime": "23:47:57", "endTime": "23:47:58", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:47:58", "endTime": "23:47:58", "type": "Work", "hours": 0, "overtime": 0 },
+      { "date": "2026-12-08", "startTime": "23:47:58", "endTime": "23:47:59", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:47:59", "endTime": "23:47:59", "type": "Work", "hours": 0, "overtime": 0 },
+      { "date": "2026-12-08", "startTime": "23:47:59", "endTime": "23:48:00", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:48:00", "endTime": "23:48:00", "type": "Work", "hours": 0, "overtime": 0 },
+      { "date": "2026-12-08", "startTime": "23:48:00", "endTime": "23:48:01", "type": "Work", "hours": 0.000277778, "overtime": 0.000277778 },
+      { "date": "2026-12-08", "startTime": "23:48:01", "endTime": "23:48:07", "type": "Work", "hours": 0.00166667, "overtime": 0.00166667 },
+      { "date": "2026-12-09", "startTime": "09:22:31", "endTime": "09:22:49", "type": "Work", "hours": 0.005, "overtime": 0 },
+      { "date": "2026-12-15", "startTime": "20:06:29", "endTime": "20:56:38", "type": "Work", "hours": 0.835833, "overtime": 0.835833 }
+    ],
+    "undoStack": [
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 20:56:38", "targetDate": "2026-12-15" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|20:06:29", "targetDate": "2026-12-15" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 09:22:49", "targetDate": "2026-12-09" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|09:22:31", "targetDate": "2026-12-09" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:48:07", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:48:01", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:48:01", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:48:00", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:48:00", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:48:00", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:48:00", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:59", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:59", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:59", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:59", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:58", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:58", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:58", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:58", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:57", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:57", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:57", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:57", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:56", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:56", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:55", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:55", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:54", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_OUT", "description": "Punched out at 23:47:52", "targetDate": "2026-12-08" },
+      { "username": "ABC", "actionType": "PUNCH_IN", "description": "LATE|23:47:50", "targetDate": "2026-12-08" }
+    ]
+  },
+  "TestUser": {
+    "isPunchedIn": false,
+    "onBreak": false,
+    "totalHours": 8.25,
+    "overtime": 0.5,
+    "breakHours": 0,
+    "lateArrivals": 1,
+    "sessions": [
+      { "date": "2026-12-08", "startTime": "09:15:00", "endTime": "17:30:00", "type": "Work", "hours": 8.25, "overtime": 0.5 }
+    ],
+    "undoStack": [
+      { "username": "TestUser", "actionType": "PUNCH_OUT", "description": "Punched out at 17:30:00", "targetDate": "2026-12-08" },
+      { "username": "TestUser", "actionType": "PUNCH_IN", "description": "LATE|09:15:00", "targetDate": "2026-12-08" }
+    ]
+  },
+  "ADMIN": {
+    "isPunchedIn": false,
+    "onBreak": false,
+    "totalHours": 0.00194444,
+    "overtime": 0,
+    "breakHours": 0,
+    "lateArrivals": 1,
+    "sessions": [
+      { "date": "2026-12-09", "startTime": "09:25:17", "endTime": "09:25:24", "type": "Work", "hours": 0.00194444, "overtime": 0 }
+    ],
+    "undoStack": [
+      { "username": "ADMIN", "actionType": "PUNCH_OUT", "description": "Punched out at 09:25:24", "targetDate": "2026-12-09" },
+      { "username": "ADMIN", "actionType": "PUNCH_IN", "description": "LATE|09:25:17", "targetDate": "2026-12-09" }
+    ]
+  }
+}
